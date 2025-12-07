@@ -1,0 +1,15 @@
+Pertanyaan Refleksi
+Setelah menyelesaikan kode, jawab pertanyaan berikut:
+
+1. Apa perbedaan antara interface dengan class biasa?
+2. Mengapa interface tidak memiliki implementasi method di dalamnya?
+3. Apa tujuan penggunaan keyword "implements" pada sebuah class?
+4. Apakah sebuah class dapat mengimplementasikan lebih dari satu interface? Jelaskan dan berikan contoh sederhana.
+5. Jika sebuah class mengimplementasikan interface, apa yang terjadi jika class tersebut tidak mengimplementasikan semua method dari interface tersebut?
+
+Jawab :
+1.Perbedaan Isi: Interface hanya berisi deklarasi method kosong (kontrak), sedangkan class biasa memiliki atribut dan logika program yang utuh.
+2.Implementasi: Karena interface hanyalah sebuah "kontrak", maka class penggunalah yang wajib menuliskan detail kode (implementasi) agar method tersebut bisa bekerja.
+3.Keyword Implements: Digunakan untuk mendeklarasikan bahwa sebuah class akan menggunakan interface tertentu dan wajib meng-override (mengisi) semua method kosongnya.
+4.Multiple Implementation: Bisa, satu class diizinkan meng-implementasikan lebih dari satu interface sekaligus (dipisahkan koma), berbeda dengan extends yang hanya bisa satu.
+5.Konsekuensi Error: Program akan error (gagal compile) jika ada method interface yang tidak di-override, karena class dianggap melanggar kontrak.
